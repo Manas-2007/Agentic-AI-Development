@@ -9,7 +9,7 @@ print(square(number))
 square_result=lambda num: num*num
 print(square_result(number))
 
-product=lambda a,b: a+b
+product=lambda a,b: a*b
 a=int(input("Enter first number : "))
 b=int(input("Enter second number : "))
 print(product(a,b))

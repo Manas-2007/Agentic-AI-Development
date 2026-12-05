@@ -35,6 +35,10 @@ print("\nTesting the update() method : ")
 print("Original Dict :",info)
 info.update({"City":"Khargone","CGPA":9})
 info["Surname"]="Patidar"
-print("New Dict :",info)
+print("New Dict :",info,"Length : ",len(info))
+
+# .clear(): Empty the Dictionary
+info.clear()
+print(info,"Length : ",len(info))
 
 
