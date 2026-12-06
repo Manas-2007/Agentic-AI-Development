@@ -18,4 +18,4 @@ print("Current Year : ",current_time.year)
 print("Current Month : ",current_time.month)
 print("Current Day : ",current_time.day)    
 print("Today's Date : ",current_time.date())
-print("Current Time : ",current_time.time())
+print("Current Time : ",current_time.time(
