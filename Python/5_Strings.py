@@ -28,3 +28,8 @@ list_data=string.split()
 print(list_data)
 d2=" ".join(list_data)
 print("Restored original data :",d2)
+
+# .strip (used to remove the empty spaces from start and end)
+name="  Sourav Sharma   "
+print("Original String :",name)
+print("Stripped Name :",name.strip())

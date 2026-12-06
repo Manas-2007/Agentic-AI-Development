@@ -28,3 +28,9 @@ print("After Remove Method :",data)
 # .pop(idx) : Remove a value at specific idx
 data.pop(1)
 print("\nAfter pop (Removing Manas):",data)
+
+# slicing concept and assignment
+lists=["Admin","Doctor","Patient","Engineer"]
+lists[2:3]="Man"
+lists[1:2]=["Mighty Dress Code"]
+print(lists)

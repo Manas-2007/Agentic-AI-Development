@@ -41,4 +41,21 @@ print("New Dict :",info,"Length : ",len(info))
 info.clear()
 print(info,"Length : ",len(info))
 
+# .pop(key) : used to remove a specific key-value pair
+my_dict={
+    "Id":101,
+    "Name":"Shubham Sharma",
+    "Branch":"AIR",
+    "Marks":89
+}
+print("Original Dict :",my_dict)
+popped_dict=my_dict.pop("Id")
+print(popped_dict)
+print("Remaining Key-pairs :",my_dict)
+
+# .popitem() : Remove key-pairs from last of the data structure
+random_pop=my_dict.popitem()
+print(random_pop)
+print(my_dict)
+
 

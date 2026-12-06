@@ -1,3 +1,5 @@
+import os
+from pathlib import Path
 # Reading a data from file (Read data from the Existing File ONLY)
 with open("New.txt","r") as file:
     data=file.read()
@@ -18,4 +20,10 @@ with open("New.txt","a") as file:
 # Writing in existing file delete the old content and insert new file appending add to last of the text 
 with open("New.txt","w") as fl:
     fl.write("Good Morning\nThis is my write operation...")
+
+# File system operations
+print("Current Working Directory :\n")
+print("Using OS Module : ",os.getcwd())
+print("Using Pathlib Module : ",Path.cwd())
+
     
