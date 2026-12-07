@@ -59,3 +59,13 @@ print(calculator(multiplication,5,6))
 y=calculator
 print(y(addition,10,15))
 print(y(multiplication,8,9))
+
+# function return Multiple Values
+def Circle_Stats(radii):
+    area=3.14*(radii**2)
+    circumference=2*3.14*radii
+
+    return (area,circumference)
+
+result=Circle_Stats(5)
+print(result)

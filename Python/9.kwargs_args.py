@@ -17,5 +17,7 @@ Print_args(100,200,300,400,500)
 def Test2(**kwargs):
     print("\n",kwargs)
 
+
+
 Test2()
 Test2(name="Rahul",marks=89)
