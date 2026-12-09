@@ -31,3 +31,15 @@ print("Average Sales per restaurent :",average)
 # Cumulative Sum per restaurent
 cumulative_sum=np.cumsum(sales_data[:,1:],axis=1)
 print("Cumulative Sum :\n",cumulative_sum)
+
+# Median sell per year
+median_value=np.median(sales_data[:,1:],axis=0)
+print("Median value per year :",median_value)
+
+# Standard Deviation per year
+std_year=np.std(sales_data[:,1:],axis=0)
+print("Standard Deviation Per Year :",std_year)
+
+# Varience per year
+var_year=np.var(sales_data[:,1:],axis=0)
+print("Varience Per Year :",var_year)
