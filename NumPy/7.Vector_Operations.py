@@ -11,7 +11,13 @@ print("Addition of Two Vectors :",addition)
 multiplication=vector1 * vector2
 print("Multiplication of Two Vectors :",multiplication)
 
-# Dot Product
+# Actual Matrix Multiplication
+a=np.array([[1,2,3],[4,5,6],[5,4,4]])       #(3,3)
+b=np.array([[4,5],[4,5],[4,5]])               #(3,2)
+result=a @ b                            # --> (3,2)
+print("Matrix Multiplication :\n",result)
+
+# Dot Product 
 dot_result=np.dot(vector1,vector2)
 print("Dot Product of Two Vectors :",dot_result)
 

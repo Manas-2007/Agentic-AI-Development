@@ -35,3 +35,11 @@ print("======SCALAR MATRIX====\n",scalar_matrix)
 # Random Matrix Generation (value between 0 and 1)
 random_matrix=np.random.random((3,4))
 print("Random Vector :",random_matrix)
+
+# Data type conversions using .astype(new_data_type)
+a=np.array([1,2,3,4,5])
+converted_dtype=a.astype(float)
+print("\n====DATA TYPE CONVERSIONS====")
+print("Original :",a.dtype)
+print("New Type :",converted_dtype.dtype)
+print("Original :",a.dtype)  # Doesn't change the original array data type
