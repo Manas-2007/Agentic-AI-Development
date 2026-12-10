@@ -43,3 +43,12 @@ print("Standard Deviation Per Year :",std_year)
 # Varience per year
 var_year=np.var(sales_data[:,1:],axis=0)
 print("Varience Per Year :",var_year)
+
+# .argmax() : Return the Index of Maximum Element
+sales_data=np.array([34,2,67,89,2])
+max_idx=np.argmax(sales_data)
+print("Maximum Data :",sales_data[max_idx])
+
+# .argmin() : Return the idx of Minium Element
+min_idx=np.argmin(sales_data)
+print("Minimum Data :",sales_data[min_idx])
