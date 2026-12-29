@@ -1,4 +1,4 @@
-data={100,200,300,400,500}
+data=[100,200,300,400,500]
 
 # Direct printing entire list (use loop)
 for x in data:

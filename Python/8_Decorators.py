@@ -1,3 +1,5 @@
+# Decorator is a special type of function that takes another function as an argument and also returns a function....
+
 #---------DECORATOR PROTOTYPE------------
 def calculation_decorator(func):
     def wrapper(num):
